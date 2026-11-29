@@ -1,18 +1,73 @@
-* {
+    /* This Property ensures that the border and padding does not overlow.
+    The ::before and ::after ensures before and after psuedo classes. */
+*, *::before, *::after { box-sizing: border-box}
 
-    /* Remove all pre-defined margin and padding */
+
+
+/* THIS SECTION IS MEANT FOR THINGS WHICH ARE UNIVERSAL.
+   THIS MEANS THAT THESE PROPERTIES APLLY EVERYWHERE. */
+
+
+
+* {
+    /* Removes all pre-defined margin and padding */
     margin: 0;
     padding: 0;
 
+    /* Temporary border to help in debugging */
+    border: 2px solid red;
+
+    /* Font used in the entire page */  
+    font-family: "Merriweather", sans-serif;
+    font-weight: 900;
+
 }
 
-body {
+a {
+    /* Removes the blue underline from all hyperlinks */
+    text-decoration: none;
+}
+
+
+
+/* THIS SECTION WILL INCLUDE THINGS WITH THEIR OWN SPECIFIC STYLE.
+    EVERYTHING UNDER HERE IS MEANT FOR THE FIRST PAGE */
+
+
+
+body{
+  
 
 }
 
+
+
+/* The First Horizontal Strip that includes the Name and Navigation */
 .Container1 {
-
+    display: flex;
+    justify-content: space-between;
+    
 }
+
+.Library {
+    display: flex;
+    align-items: flex-end;
+}
+
+.Navigation {
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+
+
+
+
+
+
 
 .Container2 {
 
